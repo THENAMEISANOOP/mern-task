@@ -1,0 +1,32 @@
+# Node modules (both frontend & backend)
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment files
+.env
+.env.*
+Frontend/.env
+Backend/.env
+
+# Build files
+Frontend/build/
+Backend/dist/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Coverage
+coverage/
