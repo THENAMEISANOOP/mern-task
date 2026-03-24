@@ -3,6 +3,9 @@ import ReactFlow from "reactflow";
 import "reactflow/dist/style.css";
 import axios from "axios";
 
+const BASE_URL = "https://mern-task-vcax.onrender.com";
+
+
 function Flow() {
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
@@ -45,7 +48,7 @@ function Flow() {
 
   const runFlow = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/api/ask-ai", {
+      const res = await axios.post(`${BASE_URL}/api/ask-ai`, {
         prompt: input
       });
       setOutput(res.data.result);
@@ -56,7 +59,7 @@ function Flow() {
 
   const saveData = async () => {
     try {
-      await axios.post("http://localhost:5000/api/save", {
+      await axios.post(`${BASE_URL}/api/save`, {
         prompt: input,
         response: output
       });
